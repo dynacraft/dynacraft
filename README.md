@@ -95,7 +95,22 @@ Learning · Research · Engineering · Craftsmanship
 - [Large Language Models · 大语言模型](https://github.com/topics/llm)
 - [MCP · 模型上下文协议](https://github.com/topics/mcp)
 
+
+## 🔧 Developer Tools ｜ 开发工具
+
+- [GitHub](https://github.com/)
+- [Visual Studio Code](https://code.visualstudio.com/)
+- [ChatGPT](https://chatgpt.com/)
+- [OpenAI Platform](https://platform.openai.com/)
+- [Microsoft Azure](https://portal.azure.com/)
+- [AWS Console](https://console.aws.amazon.com/)
+- [Git Documentation](https://git-scm.com/doc)
+- [Markdown Guide](https://www.markdownguide.org/)
+
 ---
+
+
+
 
 ## 🛠️ My Projects ｜ 个人项目
 
